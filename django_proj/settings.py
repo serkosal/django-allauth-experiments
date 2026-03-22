@@ -69,6 +69,8 @@ SITE_ID = 1
 
 ACCOUNT_EMAIL_VERIFICATION = "none"
 
+LOGIN_REDIRECT_URL = "/"
+
 # endregion
 
 ROOT_URLCONF = "django_proj.urls"
@@ -76,7 +78,7 @@ ROOT_URLCONF = "django_proj.urls"
 TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
-        "DIRS": [],
+        "DIRS": [BASE_DIR / "templates"],
         "APP_DIRS": True,
         "OPTIONS": {
             "context_processors": [
